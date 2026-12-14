@@ -5,7 +5,7 @@ Adept at collaborative teamwork, leveraging strong communication skills to drive
 
 ### 🍯 Technical Stack
 - 💪 python 𒑰 Django 𒑰 FastAPI
-- 💪  ML 𒑰 AI 𒑰 LLM 𒑰 RAG
+- 💪  ML 𒑰 AI 𒑰 LLM 𒑰 RAG 𒑰 MCP
 - 🥇 React 𒑰 Vue 𒑰 Next.js 𒑰 Nuxt.js 𒑰 Redux 𒑰 Vuex 𒑰 Vuetify 𒑰 Figma 𒑰 Material UI
 - 💪 Ruby On Rails 𒑰 Stimulus & Turbo & Hotwire 𒑰 RSpec
 - 💰 Blockchain 𒑰 NFT 𒑰 Solidity 𒑰 Web3.js
