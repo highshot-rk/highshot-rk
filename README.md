@@ -8,6 +8,7 @@ Adept at collaborative teamwork, leveraging strong communication skills to drive
 - 💪  ML 𒑰 AI 𒑰 LLM 𒑰 RAG 𒑰 MCP
 - 🥇 React 𒑰 Vue 𒑰 Next.js 𒑰 Nuxt.js 𒑰 Redux 𒑰 Vuex 𒑰 Vuetify 𒑰 Figma 𒑰 Material UI
 - 💪 Ruby On Rails 𒑰 Stimulus & Turbo & Hotwire 𒑰 RSpec
+- 💪 Java 𒑰 C# 𒑰 Java Spring 𒑰 ASP.NET
 - 💰 Blockchain 𒑰 NFT 𒑰 Solidity 𒑰 Web3.js
 - ⚡ JavaScript 𒑰 Typescript 𒑰 HTML5 𒑰 CSS3 𒑰 Bootstrap 𒑰 Tailwind CSS
 - 💪 react Native, Dart, Flutter
