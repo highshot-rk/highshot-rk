@@ -1,6 +1,6 @@
 ## 🤗 Welcome! 🙋‍♂️ About Me 
 
-Dedicated senior <strong>Python & FastAPI & AI/ML/RAG/LLM | Typescript & React & Vue</strong> strong developer with a deep passion for innovative solutions. <br/>
+Dedicated senior <strong>Python | Ruby & FastAPI | Ruby On Rails & AI/ML/RAG/LLM | Typescript & React & Vue</strong> strong developer with a deep passion for innovative solutions. <br/>
 Adept at collaborative teamwork, leveraging strong communication skills to drive successful outcomes.
 
 ### 🍯 Technical Stack
